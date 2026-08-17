@@ -1,0 +1,15 @@
+{
+  "name": "golf-jp-skill",
+  "private": true,
+  "type": "module",
+  "description": "Japanese golf course tee-time / green-fee price research (Rakuten GORA, Jalan Golf, GDO, PGM, Accordia Golf)",
+  "dependencies": {
+    "node-html-parser": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14"
+  },
+  "scripts": {
+    "test": "bun test"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+
+# Local artifacts that must never be committed — credentials live outside
+# this repo (~/.local/secrets/golf-jp.env), but these guard against stray
+# local captures/caches ending up here by accident.
+*.env
+.env*
+*.db
+*.sqlite
+*.sqlite3
+/tmp/
+*.local.json
+capture*.html
+capture*.json
